@@ -146,7 +146,8 @@ mark {
 .dog { display: block; flex: none; text-decoration: none; border-radius: 6px; }
 .dog img { display: block; width: 100%; height: auto; }
 .dog:hover img { animation: hop .5s ease 2; }
-.dog-1 { width: 34px; margin-top: -4px; }
+.dog-1 { width: 34px; align-self: flex-start; margin-top: 7.4px; }   /* feet (y 42 of 46 in the SVG) on the name's baseline (row 192 of 220 in the 34px signature) */
+.brand .dog-2 { align-self: flex-start; margin-top: 10.9px; }   /* dogs page: Luna beside Mango, feet (y 40 of -2..44) on the same baseline */
 /* Mango is black and reads on the yellow without a glow */
 .dog-2 { width: 26px; margin-top: -3px; }
 .dog-2 img { filter: drop-shadow(0 0 1px #6E520A) drop-shadow(0 0 1px #6E520A); }   /* Luna is white: a soft dark-yellow glow keeps her off the yellow header */
@@ -180,6 +181,10 @@ mark {
   .header-inner { padding-top: .7rem; padding-bottom: .6rem; }
   .nav { gap: .3rem 1.1rem; align-items: center; }
   .wordmark .signature { height: 29px; }
+  .dog-1 { margin-top: 3px; }   /* baseline of the 29px signature */
+  .brand .dog-2 { margin-top: 6.5px; }
+  /* stacked: the name (Mango to its right) on one row, the nav under it, both starting on the same line */
+  .header-inner { flex-direction: column; align-items: flex-start; justify-content: center; gap: .35rem; }
 }
 
 /* ------------------------------------------------------------------ home: sidebar + content */

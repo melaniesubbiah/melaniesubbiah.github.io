@@ -466,8 +466,8 @@ def build():
         # mark the current page in the nav, with dog 2 standing in front of it
         out = re.sub(r'<a data-nav="%s"' % re.escape(nav),
                      NAV_DOG + '<a data-nav="%s" aria-current="page"' % nav, out)
-        if nav == "dogs":   # right of the name, so the name never shifts
-            out = re.sub(r'(<a class="wordmark".*?</a>)', lambda m: m.group(1) + NAV_DOG, out, count=1, flags=re.S)
+        if nav == "dogs":   # after Mango, right of the name, so the name never shifts
+            out = re.sub(r'(<a class="dog dog-1".*?</a>)', lambda m: m.group(1) + NAV_DOG, out, count=1, flags=re.S)
         (ROOT / path.name).write_text(out, encoding="utf-8")
         print(f"built {path.name}")
 
